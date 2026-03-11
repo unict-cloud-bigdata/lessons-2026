@@ -2,7 +2,7 @@
 |---|---|---|---|
 | 1 | Prof B | "The ""New"" Big Data & Literate Programming" | Intro to the course, Notebooks (Colab), Reproducible methodology. |
 | 2 | Prof A | Intro to Google Cloud Platform & Cloud Shell | Navigation, Identity (IAM), Storage Buckets. |
-| 3 | Prof B | Thinking at Scale: From Pandas to PySpark | Limits of local RAM, introduction to distributed computing. |
+| 3 | Prof B | Thinking at Scale: From Pandas to PySpark | Limits of local RAM, introduction to distributed computing. Hadoop|
 | 4 | Prof A | BigQuery Fundamentals | Serverless architecture, first SQL queries on public datasets. |
 | 5 | Prof B | PySpark Core: Architecture and Lazy Evaluation | Driver/Worker, RDD vs Dataframes, Colab environment setup. |
 | 6 | Prof A | Loading and Managing Data in BigQuery | Data ingestion (CSV, JSON), Schema definition. |
